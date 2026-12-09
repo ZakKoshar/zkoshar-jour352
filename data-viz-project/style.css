@@ -1,0 +1,68 @@
+:root {
+    --navy: #15213b;
+    --black: #080808;
+    --white: #ffffff;
+    --light-blue: #dbe8fa;
+    --muted: #526174;
+    --link: #174b80;
+    --paper-blue: #edf3fa;
+    --font: 'Roboto', sans-serif;
+    --space: 1.5rem;
+    --section-space: 3rem;
+}
+body { background: var(--white); color: var(--navy); font-family: var(--font); line-height: 1.65; font-size: 1rem; }
+header, footer { color: var(--white); background: var(--navy); padding: var(--space) 0; }
+nav a { color: var(--white); text-decoration: none; }
+.brand { font-size: 1.4rem; font-weight: 700; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+.nav-links a { text-transform: uppercase; font-size: .85rem; }
+a { color: var(--link); }
+nav a, #sources a { color: var(--white); }
+.headline { max-width: 900px; margin: 3rem auto 2rem; text-align: center; }
+.eyebrow { color: var(--link); font-size: .8rem; letter-spacing: .12em; font-weight: 700; margin-bottom: .5rem; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.7rem); line-height: 1.08; font-weight: 700; }
+h2 { font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; }
+h3 { font-size: 1.25rem; font-weight: 700; }
+.deck { font-size: 1.2rem; color: var(--muted); margin: 1rem 0; }
+.byline, figcaption { font-size: .85rem; color: var(--muted); }
+figure { margin: 0 0 1rem; }
+figcaption { margin-top: .5rem; }
+.hero { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: center; }
+.photo { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: var(--navy); }
+.story-section { margin: var(--section-space) 0; }
+.reading { max-width: 780px; margin-left: auto; margin-right: auto; font-size: 1.1rem; }
+.pull-quote { background: var(--light-blue); color: var(--navy); padding: 2rem; font-size: 1.65rem; font-weight: 700; text-align: center; margin: 2rem 0; }
+.pull-quote footer { color: var(--navy); background: transparent; padding: .5rem 0 0; font-size: 1rem; }
+.program { display: flex; flex-direction: column; }
+.program figcaption { min-height: 4.5rem; }
+#data { background: var(--paper-blue); padding: var(--space); }
+.chart { background: var(--white); padding: .5rem; border: 1px solid #d5dfeb; margin-bottom: .75rem; }
+.chart iframe { width: 100%; height: 570px; border: 0; display: block; }
+.interactive-panel { color: var(--white); background: var(--navy); padding: var(--space); }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.filters button { background: var(--white); color: var(--navy); border: 2px solid var(--white); padding: .5rem 1rem; border-radius: 4px; font-weight: 700; }
+.filters button:hover, .filters button[aria-pressed="true"] { background: var(--light-blue); border-color: var(--navy); outline: 2px solid var(--light-blue); }
+a:focus-visible, button:focus-visible { outline: 3px solid #3982c4; outline-offset: 4px; }
+.player-table { width: 100%; border-collapse: collapse; }
+.player-table th, .player-table td { text-align: left; padding: .65rem; border-bottom: 1px solid #53617b; }
+.player-table tbody tr:nth-child(even) { background: #1d2b46; }
+.player-table th { color: var(--light-blue); }
+footer { text-align: center; }
+@media(max-width:767px) {
+    .headline { margin-top: 2rem; }
+    .hero { aspect-ratio: 3 / 2; }
+    .program figcaption { min-height: 0; }
+    .interactive-panel, #data { padding: 1rem; }
+    .player-table { min-width: 550px; }
+    .nav-links { margin-top: .5rem; }
+}
+
+.chart iframe[title="Elite transfer additions"] { height: 430px; }
+.chart iframe[title="Transfer destinations"] { height: 470px; }
+@media (max-width: 991px) {
+    .chart iframe[title="Position breakdown"] { height: 750px; }
+    .chart iframe[title="Transfer destinations"] { height: 650px; }
+}
+
+/* Keep the full action photograph visible within the program row. */
+.action-photo { object-fit: contain; background: var(--paper-blue); }
